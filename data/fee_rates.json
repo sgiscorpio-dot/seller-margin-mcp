@@ -1,0 +1,180 @@
+{
+  "version": "2026-06-01",
+  "source_note": "Baseline 2026 seller fee schedules for Amazon FBA, Amazon FBM, TikTok Shop, and Shopify across US, UK, EU, and CA. Includes base referral commission, standard-size fulfillment fee (FBA), payment processing fee, and typical category-average refund/return shrinkage rate estimates.",
+  "regions": {
+    "US": {
+      "name": "United States",
+      "currency": "USD",
+      "currency_symbol": "$"
+    },
+    "UK": {
+      "name": "United Kingdom",
+      "currency": "GBP",
+      "currency_symbol": "£"
+    },
+    "EU": {
+      "name": "European Union",
+      "currency": "EUR",
+      "currency_symbol": "€"
+    },
+    "CA": {
+      "name": "Canada",
+      "currency": "CAD",
+      "currency_symbol": "C$"
+    }
+  },
+  "platforms": {
+    "amazon_fba": {
+      "display_name": "Amazon FBA",
+      "shipping_cost_note": "shipping_cost represents inbound freight/prep to Amazon FBA; outbound pick/pack/ship is billed via fulfillment_fee_fixed.",
+      "regions": {
+        "US": {
+          "referral_fee_rate": 0.15,
+          "min_referral_fee": 0.30,
+          "fulfillment_fee_fixed": 3.40,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.05
+        },
+        "UK": {
+          "referral_fee_rate": 0.15,
+          "min_referral_fee": 0.25,
+          "fulfillment_fee_fixed": 2.85,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.05
+        },
+        "EU": {
+          "referral_fee_rate": 0.15,
+          "min_referral_fee": 0.30,
+          "fulfillment_fee_fixed": 3.30,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.055
+        },
+        "CA": {
+          "referral_fee_rate": 0.15,
+          "min_referral_fee": 0.40,
+          "fulfillment_fee_fixed": 5.20,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.05
+        }
+      }
+    },
+    "amazon_fbm": {
+      "display_name": "Amazon FBM",
+      "shipping_cost_note": "Seller fulfills directly; shipping_cost covers outbound shipping label and packaging.",
+      "regions": {
+        "US": {
+          "referral_fee_rate": 0.15,
+          "min_referral_fee": 0.30,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.035
+        },
+        "UK": {
+          "referral_fee_rate": 0.15,
+          "min_referral_fee": 0.25,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.035
+        },
+        "EU": {
+          "referral_fee_rate": 0.15,
+          "min_referral_fee": 0.30,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.04
+        },
+        "CA": {
+          "referral_fee_rate": 0.15,
+          "min_referral_fee": 0.40,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.035
+        }
+      }
+    },
+    "tiktok_shop": {
+      "display_name": "TikTok Shop",
+      "shipping_cost_note": "Merchant-shipped baseline (payment processing bundled in referral commission); shipping_cost covers seller outbound shipping.",
+      "regions": {
+        "US": {
+          "referral_fee_rate": 0.06,
+          "min_referral_fee": 0.0,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.06
+        },
+        "UK": {
+          "referral_fee_rate": 0.09,
+          "min_referral_fee": 0.0,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.06
+        },
+        "EU": {
+          "referral_fee_rate": 0.05,
+          "min_referral_fee": 0.0,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.06
+        },
+        "CA": {
+          "referral_fee_rate": 0.06,
+          "min_referral_fee": 0.0,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.0,
+          "payment_processing_fixed_fee": 0.0,
+          "refund_loss_rate": 0.06
+        }
+      }
+    },
+    "shopify": {
+      "display_name": "Shopify",
+      "shipping_cost_note": "Direct-to-consumer store using Shopify Payments (0% marketplace commission); shipping_cost covers outbound shipping label.",
+      "regions": {
+        "US": {
+          "referral_fee_rate": 0.0,
+          "min_referral_fee": 0.0,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.029,
+          "payment_processing_fixed_fee": 0.30,
+          "refund_loss_rate": 0.025
+        },
+        "UK": {
+          "referral_fee_rate": 0.0,
+          "min_referral_fee": 0.0,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.02,
+          "payment_processing_fixed_fee": 0.25,
+          "refund_loss_rate": 0.025
+        },
+        "EU": {
+          "referral_fee_rate": 0.0,
+          "min_referral_fee": 0.0,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.024,
+          "payment_processing_fixed_fee": 0.25,
+          "refund_loss_rate": 0.025
+        },
+        "CA": {
+          "referral_fee_rate": 0.0,
+          "min_referral_fee": 0.0,
+          "fulfillment_fee_fixed": 0.0,
+          "payment_processing_fee_rate": 0.029,
+          "payment_processing_fixed_fee": 0.30,
+          "refund_loss_rate": 0.025
+        }
+      }
+    }
+  }
+}

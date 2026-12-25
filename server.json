@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sgiscorpio-dot/seller-margin-mcp",
+  "description": "Cross-platform profit margin, fee & break-even ROAS calculator for Amazon, TikTok Shop & Shopify.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/sgiscorpio-dot/seller-margin-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://seller-margin.cloud.run/mcp"
+    }
+  ]
+}
