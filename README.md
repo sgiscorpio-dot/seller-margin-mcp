@@ -8,7 +8,7 @@ Stop guessing marketplace fees or overlooking return shrinkage and ad-spend brea
 
 ## Try These 3 Prompts
 
-Connect `https://seller-margin.cloud.run/mcp` (no API key needed for 3 free checks/day) and run these prompts to see real calculations:
+Connect `https://seller-margin-mcp-439283107438.us-east1.run.app/mcp` (no API key needed for 3 free checks/day) and run these prompts to see real calculations:
 
 ### 1. Compare All 4 Channels Side-by-Side (Instant Markdown Table)
 > `Compare my true net profit and margin across Amazon FBA, Amazon FBM, TikTok Shop, and Shopify for a $39.99 product with $9.00 COGS and $4.50 shipping.`
@@ -86,7 +86,7 @@ Returns the full JSON fee and refund shrinkage schedule (`data/fee_rates.json`).
 {
   "mcpServers": {
     "seller-margin": {
-      "url": "https://seller-margin.cloud.run/mcp",
+      "url": "https://seller-margin-mcp-439283107438.us-east1.run.app/mcp",
       "headers": {
         "Authorization": "Bearer sm_live_YOUR_API_KEY"
       }

@@ -10,7 +10,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://seller-margin.cloud.run/mcp"
+      "url": "https://seller-margin-mcp-439283107438.us-east1.run.app/mcp"
     }
   ]
 }
